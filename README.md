@@ -35,7 +35,7 @@ This indicator resets CVD to zero at the open of each session. What you see is t
 | hBD | Hidden Bullish Divergence: price makes a higher low, CVD makes a lower low. Uptrend intact beneath the surface. |
 | hBrD | Hidden Bearish Divergence: price makes a lower high, CVD makes a higher high. Downtrend continuation despite apparent strength. |
 
-Each signal draws a line between the two pivots that form the divergence — in the CVD pane between CVD pivot values, and on the main chart between price pivot values.
+Each signal draws a line between the two pivots that form the divergence - in the CVD pane between CVD pivot values, and on the main chart between price pivot values.
 
 ## Same-Session Constraint
 
@@ -67,12 +67,15 @@ A bar closing at its high contributes its full volume as buying. A bar closing a
 
 **15m to 4H.** A warning label appears if the indicator is applied to a daily or higher timeframe.
 
-## Installation
+## How to use
 
-1. Open TradingView and go to Pine Script Editor
-2. Paste the contents of `SessionCVD.pine`, add it to a new pane
-3. Paste the contents of `SessionCVD_Labels.pine`, add it as an overlay
-4. Match the settings between both scripts
+Add the published indicators directly from TradingView, no copy-paste needed:
+
+1. CVD pane: [Session CVD Divergence](https://www.tradingview.com/script/efgrb3ja-Session-CVD-Divergence/)
+2. Chart overlay: [Session CVD Chart Labels](https://www.tradingview.com/script/E3noUsx0-Session-CVD-Chart-Labels/)
+3. Add both, then match the settings between them.
+
+The full source lives in this repo under the MPL 2.0 license if you want to read or fork it.
 
 ## License
 
